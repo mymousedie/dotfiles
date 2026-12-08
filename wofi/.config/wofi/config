@@ -1,0 +1,9 @@
+width=600
+height=400
+location=center
+show=drun
+prompt=Search...
+allow_images=24
+image_size=24
+insensitive=true
+no_actions=true

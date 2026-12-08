@@ -1,0 +1,35 @@
+[global]
+    follow = mouse
+    width = 350
+    height = (0,150)
+    origin = top-right
+    offset = (12,48)
+    corner_radius = 12
+    frame_width = 1
+    frame_color = "#262626"
+    separator_color = frame
+    gap_size = 8
+    padding = 12
+    horizontal_padding = 14
+    font = JetBrainsMono Nerd Font 10
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    icon_position = left
+    max_icon_size = 40
+
+[urgency_low]
+    background = "#111111"
+    foreground = "#7a7a7a7a"
+    timeout = 4
+
+[urgency_normal]
+    background = "#111111"
+    foreground = "#e8e8e8"
+    timeout = 6
+
+[urgency_critical]
+    background = "#e8e8e8"
+    foreground = "#111111"
+    frame_color = "#ffffff"
+    timeout = 0
+
